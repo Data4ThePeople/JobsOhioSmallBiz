@@ -43,7 +43,13 @@ Since: 2026-11-18
 
 ## Stale
 
-None.
+- **Lateral Gig, on hold (Eric, 2026-12-07).** Lateral Gig's signed agreement
+  is in its June 2026 court file (26CV005490), but `data/grant_conditions.csv`
+  was never rerun after that suit was added. Rerunning `19_grant_conditions.py`
+  makes "agreement seen" 39 companies, $8.2M; the jobsohio-grants post says
+  "That is 38 companies and about $8 million." Do not change the data, tool,
+  post or Prismic until after Marty's story is published. Then: rerun 19,
+  09, build, the 30 audit, and propose the one-word post edit to Eric.
 
 ## Reminders for writing (raise at Step 2a)
 
