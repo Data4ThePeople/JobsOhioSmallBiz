@@ -701,7 +701,17 @@ The 12 that do not were either paid under another name, paid $5,000 or less
 (below the Schedule I threshold), given something other than a reportable
 grant, or are individuals rather than companies.
 
-**The sum pleaded is not the grant, and usually differs from it.** 31 of the 47
+One match is set by hand in `CASE_RECIPIENT` in `scripts/22_lawsuits.py`,
+because the name match finds the wrong company. Lincoln Electric Automation
+(22CV006725) is Wayne Trail Technologies, renamed: the complaint attaches the
+Secretary of State Certificate of Amendment and pleads $100,000 for the Fort
+Loramie site, which is Wayne Trail's FY2019 Schedule I row (EIN 340922427). By
+name alone it matched The Lincoln Electric Company, which was paid $1,000,000
+under two other grants. In `scripts/09_analyze.py` a suit joins to its parent
+by `recipient_id`, like the conditions file, because the parent names are
+spelled differently across payees.
+
+**The sum pleaded is not always the grant.** 32 of the 48
 suits where both figures exist agree exactly; the other 16 differ for
 structural reasons, not errors. A company can hold a grant agreement, a Talent
 Acquisition Services agreement and a loan at once and be sued on one of them. A

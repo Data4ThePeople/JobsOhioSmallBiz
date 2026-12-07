@@ -192,7 +192,10 @@ def load_side_findings(parents, moved=None):
                 sought_total += float(m2.group(1).replace(",", ""))
             if not r["recipient"]:
                 continue
-            k = key(r["parent"], by_name.get(r["recipient"].strip()) or r["recipient"].strip())
+            # recipient_id first, as for conditions: Wayne Trail's parent is
+            # spelled without ", Inc." and a name key dropped its suit
+            k = parent_of(r.get("recipient_id"), r["parent"],
+                          by_name.get(r["recipient"].strip()) or r["recipient"].strip())
             # the clerk serves a case only behind its disclaimer, so the link
             # goes to the case search with the case already filled in; a reader
             # accepts the disclaimer once and lands on the docket

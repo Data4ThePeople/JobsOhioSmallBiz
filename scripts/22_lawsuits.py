@@ -38,6 +38,18 @@ NOISE = {"inc", "llc", "ltd", "corp", "corporation", "company", "co", "lp", "llp
          "enterprises", "services", "manufacturing"}
 
 
+# Suits where the name match finds the wrong recipient, keyed by case number.
+# Each entry rests on the complaint itself, not on the name.
+#   22CV006725  LINCOLN ELECTRIC AUTOMATION INC is Wayne Trail Technologies
+#               renamed (Exhibit 1 is the Secretary of State Certificate of
+#               Amendment). The agreement is for the Fort Loramie site and the
+#               complaint pleads $100,000 disbursed, the FY2019 Wayne Trail row.
+#               The name match alone lands on The Lincoln Electric Company.
+CASE_RECIPIENT = {
+    "22CV006725": ("EIN:340922427", "renamed, per complaint"),
+}
+
+
 def defendant(caption):
     """The defendant side of 'JOBSOHIO -VS- X ET AL', or the debtor name."""
     parts = re.split(r"\s+-VS-\s+", caption)
@@ -120,6 +132,10 @@ def main():
                 else "suit" if c["party_role"] == "PL" else "against JobsOhio")
         name = defendant(c["caption"])
         p, how = match(name)
+        fix = CASE_RECIPIENT.get(c["case"].replace(" ", "").upper())
+        if fix:
+            p = next(x for x in parents if x["recipient_id"] == fix[0])
+            how = fix[1]
         d = read.get(c["case"].replace(" ", "").upper(), {})
         rows.append({
             # join key, for the same reason as failures.csv and

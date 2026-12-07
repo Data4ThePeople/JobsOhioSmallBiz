@@ -1060,8 +1060,7 @@ and the reasons are structural rather than errors:
 - A suit can cover one of several grants. Keno Kozie took $40,000 in FY2019 and
   $600,000 in FY2021; JobsOhio sued on the $40,000.
 - The Schedule I row is the parent's total across years and payees, while the
-  complaint pleads what was disbursed under one agreement. Lincoln Electric
-  $1,000,000 against $100,000 pleaded; Treves $800,000 against $200,000;
+  complaint pleads what was disbursed under one agreement. Treves $800,000 against $200,000;
   S&P Data $650,000 against $150,000; Republic Steel $500,000 against $300,000.
 - JobsOhio sometimes demands less than the whole: Champlain's agreement
   authorized $250,000 and the suit sought only the $108,375.03 advanced outside
