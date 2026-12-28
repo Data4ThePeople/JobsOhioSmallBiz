@@ -1,0 +1,11 @@
+{
+  "title": "Where JobsOhio’s grant money went in Ohio",
+  "caption": "$1.26 billion placed in an Ohio county, FY2014 to FY2025. Tracts are in five equal groups by income; darker is poorer.",
+  "source": "JobsOhio Form 990, Schedule I; Census Bureau, American Community Survey 2020-2024",
+  "source_ids": [],
+  "alt": "Animated map of Ohio. Census tracts are shaded blue by median household income in five equal groups, darker for poorer. Orange circles on each county show JobsOhio grant dollars, alternating between total dollars and dollars per person. By total, the largest are Cuyahoga at $227.7 million, Franklin at $150.3 million and Licking at $145.9 million. Per person, the largest are Licking at $802, Belmont at $566 and Logan at $456.",
+  "width": "wide",
+  "data_through": null,
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/JobsOhioSmallBiz/blob/main/DATASETS.md"
+}

@@ -19,5 +19,26 @@
     "height": 900,
     "url": "https://images.prismic.io/data4thepeople/FBNV_j6Ss-Xorsvp_01-income-health-ohio.gif?auto=format,compress",
     "stamp": "603800:1794951980"
+  },
+  "images/v2/01-income-health-ohio.gif": {
+    "id": "chLasymsiFrETwmj",
+    "width": 1600,
+    "height": 1200,
+    "url": "https://images.prismic.io/data4thepeople/chLasymsiFrETwmj_01-income-health-ohio.gif?auto=format,compress",
+    "stamp": "931043:1798496006"
+  },
+  "images/v2/02-jobsohio-map.gif": {
+    "id": "UXyckXIKGUiKZykD",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/UXyckXIKGUiKZykD_02-jobsohio-map.gif?auto=format,compress",
+    "stamp": "373656:1798496007"
+  },
+  "images/v2/ohio-income-health-hero-1680x1080.png": {
+    "id": "aOsO21ZHUgyYtWPu",
+    "width": 1680,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/aOsO21ZHUgyYtWPu_ohio-income-health-hero-1680x1080.png?auto=format,compress",
+    "stamp": "339077:1798496007"
   }
 }

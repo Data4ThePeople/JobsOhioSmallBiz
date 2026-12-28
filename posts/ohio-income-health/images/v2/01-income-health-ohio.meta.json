@@ -1,0 +1,11 @@
+{
+  "title": "Income and eight health measures in Ohio",
+  "caption": "Each dot is one of 3,115 census tracts; income of $250k or more is shown at $250k. Health figures are model-based estimates. Rank correlation compares the order of tracts on income and on health. It runs from −1 to 1; 0 means no pattern.",
+  "source": "Census Bureau, American Community Survey 2020-2024; CDC PLACES 2025",
+  "source_ids": [],
+  "alt": "Animated scatter plot of 3,115 Ohio census tracts in blue, cycling through eight health measures, with median household income across and the share of adults up. In every frame the dots are highest at low incomes and fall as income rises, flattening above about $100,000. Rank correlation with income: food insecurity −0.87, fair or poor health −0.86, no leisure-time activity −0.82, smoking −0.80, short sleep −0.78, diabetes −0.74, obesity −0.74, loneliness −0.70.",
+  "width": "wide",
+  "data_through": null,
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/JobsOhioSmallBiz/blob/main/DATASETS.md"
+}

@@ -5,8 +5,8 @@ slug: jobsohio-grants
 date: 2026-11-17
 time: 07:30:00-05:00
 section: Visualization
-hero: images/jobsohio-grants-hero-1680x1080.png
-hero_alt: Summary cards from the JobsOhio grants tool, covering 2,415 grants and $1.35 billion to 1,700 companies and organizations, fiscal years 2014 to 2025. Two headline figures: 19% of the dollars went to businesses under 500 employees at the parent company, and 7.8% went to businesses under 100. A grid crossing size with home state, where small means under 500 employees, shows the share of dollars: small Ohio 16%, small elsewhere 2.9%, large Ohio 20%, large elsewhere 61%.
+hero: images/v2/jobsohio-grants-hero-1680x1080.png
+hero_alt: Cover reading "Every JobsOhio grant, in one searchable tool. Fiscal years 2014 to 2025." Beside it, four squares sized by share of grant dollars to businesses, by company size and home state. Small means under 500 employees at the parent company. Small, based in Ohio: 16%. Small, based elsewhere: 2.9%. Large, based in Ohio: 20%. Large, based elsewhere: 61%, the largest square.
 meta_title: JobsOhio Grants Database: Every Award, 2014 to 2025
 description: Search every grant JobsOhio paid on its IRS Form 990: 2,415 awards, $1.35 billion, 1,700 companies, by business size, home state and what happened next.
 keywords: JobsOhio, JobsOhio grants, Ohio economic development, JobsOhio grant recipients, Ohio business incentives, JobsOhio accountability, Form 990 Schedule I, Ohio economic development transparency
