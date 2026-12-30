@@ -12,8 +12,8 @@ description: A map of where 12 years of JobsOhio grants landed by county, set ag
 keywords: JobsOhio grants by county, where JobsOhio money goes, JobsOhio map, Ohio income and health by census tract, Ohio economic development and public health, CDC PLACES Ohio
 schema_type: article
 drop_cap: false
-heading_spacer: none
-caption_spacer: none
+heading_spacer: 20px
+caption_spacer: 20px
 dividers: false
 prismic_id: avzHBRIAACYALnny
 updated: 2026-11-17
